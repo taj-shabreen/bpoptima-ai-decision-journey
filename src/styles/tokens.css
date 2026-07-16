@@ -1,0 +1,33 @@
+/*
+  Design tokens — the single source of truth for the palette, type, and
+  radius scale described in bpoptima-homepage-spec.md.
+
+  Nothing else in the codebase should hardcode a hex value or a font name.
+  tailwind.config.ts points here; components consume Tailwind utility
+  classes (bg-ink, text-evidence, etc.), never raw var() calls directly,
+  so there is exactly one place to audit or change the visual identity.
+*/
+
+:root {
+  /* ---- Color: audit/ledger materiality, not "futuristic AI" materiality ---- */
+  --color-ink: #12161c;          /* background, near-black slate */
+  --color-ink-raised: #1b2027;   /* panel surface, one step up from --ink */
+  --color-paper: #ece9e1;        /* evidence-document surface, warm bone */
+  --color-line: #2e343c;         /* hairline dividers on dark */
+  --color-text: #edeae2;         /* primary text on dark */
+  --color-text-dim: #8b92a0;     /* secondary text on dark */
+
+  --color-ok: #3f7a5c;           /* deterministic pass / auto-approve */
+  --color-review: #b8860b;       /* routed to human */
+  --color-reject: #9b3a3a;       /* declined */
+  --color-evidence: #d9c36a;     /* source-span highlight — the one accent color */
+
+  /* ---- Type: ledger/legal register, not "AI product" register ---- */
+  --font-display: 'Newsreader', ui-serif, serif;
+  --font-body: 'IBM Plex Sans', ui-sans-serif, system-ui, sans-serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, 'SF Mono', monospace;
+
+  /* ---- Radius: a ledger has corners, not bubbles ---- */
+  --radius-default: 3px;
+  --radius-sm: 2px;
+}

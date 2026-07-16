@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BPOptima — The system of record for judgment</title>
+    <meta name="description" content="GroundSet reads evidence, applies your rules, and routes every decision with a full audit trail." />
+
+    <!-- Self-hosted, subset fonts (see public/fonts/) — no third-party font CDN
+         request on first paint. Preloaded because Hero's headline is the
+         first thing to render and a font swap mid-stagger would look broken. -->
+    <link rel="preload" href="/fonts/newsreader-latin-500.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/fonts/plex-sans-latin-400.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/fonts/plex-mono-latin-400.woff2" as="font" type="font/woff2" crossorigin />
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

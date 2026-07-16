@@ -1,0 +1,49 @@
+@import './styles/tokens.css';
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/*
+  Self-hosted, subset (Latin-only) font files — see public/fonts/.
+  font-display: swap avoids a blank-text flash; the preload links in
+  index.html avoid a mid-stagger font swap on the Hero headline specifically.
+  Actual .woff2 binaries are not part of this scaffolding step — dropped
+  into public/fonts/ when real copy/animation is implemented.
+*/
+@font-face {
+  font-family: 'Newsreader';
+  src: url('/fonts/newsreader-latin-500.woff2') format('woff2');
+  font-weight: 500;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'IBM Plex Sans';
+  src: url('/fonts/plex-sans-latin-400.woff2') format('woff2');
+  font-weight: 400;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'IBM Plex Mono';
+  src: url('/fonts/plex-mono-latin-400.woff2') format('woff2');
+  font-weight: 400;
+  font-display: swap;
+}
+
+html {
+  background: var(--color-ink);
+  color: var(--color-text);
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-body);
+}
+
+/* Visible focus outline everywhere — never removed without a replacement. */
+:focus-visible {
+  outline: 2px solid var(--color-evidence);
+  outline-offset: 2px;
+}
